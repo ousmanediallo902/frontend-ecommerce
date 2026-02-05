@@ -1,0 +1,14 @@
+export { default as Dashboard } from "./Dashboard";
+export { default as About } from "./About";
+export { default as Contact } from "./Contact";
+export { default as Profile } from "./Profile";
+export { default as Home } from "./Home";
+export { default as UserManagement } from "./UserManagement";
+export { default as ProductManagement } from "./ProductManagement";
+export { default as Catalog } from "./Catalog";
+export { default as ProductDetail } from "./ProductDetail";
+export { default as Panier } from "./Panier";
+export { default as Checkout } from "./Checkout";
+export { default as CommandeConfirmation } from "./CommandeConfirmation";
+export { default as MesCommandes } from "./MesCommandes";
+export { default as CommandeDetail } from "./CommandeDetail";
