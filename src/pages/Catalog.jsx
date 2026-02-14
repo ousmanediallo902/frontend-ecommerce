@@ -135,10 +135,10 @@ function ProductCard({ produit, onAddToCart }) {
 
   // Debug: afficher la structure du produit
   console.log('Produit individuel:', produit);
-  console.log('Stock disponible:', produit.quantiteEnStock);
+  console.log('Stock disponible:', produit.stock);
 
-  // Vérifier différentes propriétés possibles pour le stock
-  const stock = produit.quantiteEnStock || produit.quantite_en_stock || produit.stock || produit.quantite || 0;
+  // Utiliser la propriété 'stock' retournée par le backend
+  const stock = produit.stock || 0;
 
   return (
     <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">

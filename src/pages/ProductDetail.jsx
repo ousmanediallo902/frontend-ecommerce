@@ -190,7 +190,7 @@ export default function ProductDetail() {
               <div className="mb-6">
                 <p className="text-gray-600 dark:text-gray-400">
                   <span className="font-semibold">Stock disponible:</span>{' '}
-                  {produit.quantiteEnStock || 0} unités
+                  {produit.stock || 0} unités
                 </p>
               </div>
 
